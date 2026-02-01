@@ -1,0 +1,13 @@
+body{
+font-family:Arial, sans-serif;
+padding:20px;
+}
+select{
+margin-right:10px;
+padding:5px;
+}
+.product{
+border:1px solid #ccc;
+padding:10px;
+margin:10px 0;
+}

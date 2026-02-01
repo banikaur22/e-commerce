@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>E-commerce Products</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h2>Product Listing</h2>
+<select id="categoryFilter" onchange="filterProducts()">
+<option value="all">All Categories</option>
+<option value="Electronics">Electronics</option>
+<option value="Fashion">Fashion</option>
+<option value="Books">Books</option>
+<option value="Home">Home</option>
+</select>
+<select id="sortOption" onchange="sortProducts()">
+<option value="">Sort By</option>
+<option value="priceAsc">Price ↑</option>
+<option value="priceDesc">Price ↓</option>
+<option value="nameAsc">Name A-Z</option>
+<option value="nameDesc">Name Z-A</option>
+<option value="ratingAsc">Rating ↑</option>
+<option value="ratingDesc">Rating ↓</option>
+</select>
+<div id="productContainer"></div>
+<script src="script.js"></script>
+</body>
+</html>
